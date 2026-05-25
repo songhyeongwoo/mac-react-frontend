@@ -1,0 +1,68 @@
+import type { ChartGalleryItem } from '../../../shared/types/chart.types'
+
+export const chartGalleryItems: ChartGalleryItem[] = [
+  {
+    id: 'bar-basic',
+    title: 'Bar chart',
+    description: 'Compare values across categories.',
+    category: 'comparison',
+    chartType: 'bar',
+    available: true,
+  },
+  {
+    id: 'line-trend',
+    title: 'Line trend',
+    description: 'Show change across time or ordered stages.',
+    category: 'trend',
+    chartType: 'line',
+    available: true,
+  },
+  {
+    id: 'area-growth',
+    title: 'Area growth',
+    description: 'Emphasize cumulative movement over time.',
+    category: 'trend',
+    chartType: 'area',
+    available: true,
+  },
+  {
+    id: 'donut-share',
+    title: 'Donut share',
+    description: 'Show part-to-whole proportions.',
+    category: 'composition',
+    chartType: 'donut',
+    available: true,
+  },
+  {
+    id: 'pie-share',
+    title: 'Pie chart',
+    description: 'Compact view for a small number of parts.',
+    category: 'composition',
+    chartType: 'pie',
+    available: true,
+  },
+  {
+    id: 'scatter-relation',
+    title: 'Scatter plot',
+    description: 'Explore relationships between two measures.',
+    category: 'relationship',
+    chartType: 'scatter',
+    available: true,
+  },
+  {
+    id: 'heatmap-density',
+    title: 'Heatmap',
+    description: 'Scan dense values by color intensity.',
+    category: 'distribution',
+    chartType: 'heatmap',
+    available: true,
+  },
+  {
+    id: 'racing-bar',
+    title: 'Racing bar',
+    description: 'Animate ranked changes across periods.',
+    category: 'trend',
+    chartType: 'racing-bar',
+    available: true,
+  },
+]
